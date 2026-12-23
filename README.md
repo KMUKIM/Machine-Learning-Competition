@@ -4,7 +4,7 @@ This project predicts a continuous target, `target_reg`, from numerical features
 
 The best submission achieved a **public leaderboard RMSE of 156.2791**, placing **4th** on the public leaderboard as reported in the final presentation.
 
-[Final presentation (PDF)](presentation/final-presentation.pdf)
+Final presentation PDFs · [English translation](presentation/final-presentation-en.pdf) · [Original Korean](presentation/final-presentation.pdf)
 
 ## Models and results
 
